@@ -46,6 +46,8 @@ export function Footer() {
               <li><Link to="/about" className="text-gray-300 hover:text-accent transition-colors flex items-center gap-1"><ArrowRight className="w-3 h-3" /> About Us</Link></li>
               <li><Link to="/products" className="text-gray-300 hover:text-accent transition-colors flex items-center gap-1"><ArrowRight className="w-3 h-3" /> Products</Link></li>
               <li><Link to="/services" className="text-gray-300 hover:text-accent transition-colors flex items-center gap-1"><ArrowRight className="w-3 h-3" /> Services</Link></li>
+              <li><Link to="/blog" className="text-gray-300 hover:text-accent transition-colors flex items-center gap-1"><ArrowRight className="w-3 h-3" /> Blog</Link></li>
+              <li><Link to="/faq" className="text-gray-300 hover:text-accent transition-colors flex items-center gap-1"><ArrowRight className="w-3 h-3" /> FAQ</Link></li>
             </ul>
           </div>
 

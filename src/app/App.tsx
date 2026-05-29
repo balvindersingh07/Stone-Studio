@@ -5,6 +5,8 @@ import { AboutPage } from './pages/AboutPage';
 import { ProductsPage } from './pages/ProductsPage';
 import { ProductDetailsPage } from './pages/ProductDetailsPage';
 import { ServicesPage } from './pages/ServicesPage';
+import { BlogPage } from './pages/BlogPage';
+import { FAQPage } from './pages/FAQPage';
 import { ContactPage } from './pages/ContactPage';
 import { RequestQuotePage } from './pages/RequestQuotePage';
 import { AdminLoginPage } from './pages/admin/AdminLoginPage';
@@ -24,6 +26,8 @@ export default function App() {
         <Route path="/products" element={<Layout><ProductsPage /></Layout>} />
         <Route path="/products/:id" element={<Layout><ProductDetailsPage /></Layout>} />
         <Route path="/services" element={<Layout><ServicesPage /></Layout>} />
+        <Route path="/blog" element={<Layout><BlogPage /></Layout>} />
+        <Route path="/faq" element={<Layout><FAQPage /></Layout>} />
         <Route path="/contact" element={<Layout><ContactPage /></Layout>} />
         <Route path="/request-quote" element={<Layout><RequestQuotePage /></Layout>} />
       </Routes>
