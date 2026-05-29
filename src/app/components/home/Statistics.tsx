@@ -71,13 +71,13 @@ function Counter({ end, duration = 2000 }: { end: number; duration?: number }) {
 
 export function Statistics() {
   return (
-    <section className="py-20 bg-primary text-primary-foreground">
+    <section className="py-20 bg-gradient-to-r from-primary to-[#2d394e] text-primary-foreground">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {stats.map((stat, index) => {
             const Icon = stat.icon;
             return (
-              <div key={index} className="text-center">
+              <div key={index} className="text-center glass-card rounded-2xl p-6 soft-shadow premium-hover">
                 <div className="inline-flex items-center justify-center w-16 h-16 bg-accent rounded-full mb-4">
                   <Icon className="w-8 h-8 text-accent-foreground" />
                 </div>

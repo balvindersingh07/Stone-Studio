@@ -5,12 +5,12 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-primary text-primary-foreground">
+    <footer className="bg-primary text-primary-foreground mt-12">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
-          <div>
+          <div className="glass-card rounded-2xl p-5">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 bg-white rounded flex items-center justify-center">
+              <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center">
                 <span className="text-accent font-bold text-2xl">SE</span>
               </div>
               <div>
@@ -40,7 +40,7 @@ export function Footer() {
             </div>
           </div>
 
-          <div>
+          <div className="glass-card rounded-2xl p-5">
             <h3 className="font-semibold mb-4 text-accent">Quick Links</h3>
             <ul className="space-y-2">
               <li><Link to="/about" className="text-gray-300 hover:text-accent transition-colors flex items-center gap-1"><ArrowRight className="w-3 h-3" /> About Us</Link></li>
@@ -51,7 +51,7 @@ export function Footer() {
             </ul>
           </div>
 
-          <div>
+          <div className="glass-card rounded-2xl p-5">
             <h3 className="font-semibold mb-4 text-accent">Products</h3>
             <ul className="space-y-2">
               <li><Link to="/products?category=indian-bricks" className="text-gray-300 hover:text-accent transition-colors flex items-center gap-1"><ArrowRight className="w-3 h-3" /> Indian Bricks</Link></li>
@@ -60,7 +60,7 @@ export function Footer() {
             </ul>
           </div>
 
-          <div>
+          <div className="glass-card rounded-2xl p-5">
             <h3 className="font-semibold mb-4 text-accent">Contact Info</h3>
             <ul className="space-y-3">
               <li className="flex items-start gap-3">

@@ -37,9 +37,9 @@ const posts = [
 export function BlogPage() {
   return (
     <div>
-      <div className="bg-gradient-to-r from-primary to-primary/90 text-primary-foreground py-16">
+      <div className="bg-gradient-to-r from-primary to-primary/90 text-primary-foreground py-16 rounded-b-[2rem] soft-shadow">
         <div className="container mx-auto px-4">
-          <h1 className="text-5xl font-bold mb-4">Blog & Buying Guides</h1>
+          <h1 className="text-5xl font-bold mb-4 premium-title">Blog & Buying Guides</h1>
           <p className="text-xl text-gray-200">
             India-focused tips and ideas for Indian Bricks, India Brick Tiles, and Floor Tiles.
           </p>
@@ -50,7 +50,7 @@ export function BlogPage() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {posts.map((post) => (
-              <article key={post.id} className="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
+              <article key={post.id} className="glass-card soft-shadow rounded-2xl overflow-hidden premium-hover transition-shadow">
                 <img src={post.image} alt={post.title} className="w-full h-56 object-cover" />
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-3 text-sm text-muted-foreground">

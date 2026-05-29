@@ -30,9 +30,9 @@ const faqs = [
 export function FAQPage() {
   return (
     <div>
-      <div className="bg-gradient-to-r from-primary to-primary/90 text-primary-foreground py-16">
+      <div className="bg-gradient-to-r from-primary to-primary/90 text-primary-foreground py-16 rounded-b-[2rem] soft-shadow">
         <div className="container mx-auto px-4">
-          <h1 className="text-5xl font-bold mb-4">Frequently Asked Questions</h1>
+          <h1 className="text-5xl font-bold mb-4 premium-title">Frequently Asked Questions</h1>
           <p className="text-xl text-gray-200">
             Clear answers to common questions about our products and delivery services across India.
           </p>
@@ -43,7 +43,7 @@ export function FAQPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto space-y-4">
             {faqs.map((item, index) => (
-              <div key={index} className="bg-white border border-border rounded-lg p-6">
+              <div key={index} className="glass-card soft-shadow rounded-2xl p-6 premium-hover">
                 <h2 className="text-lg font-semibold mb-3 flex items-start gap-2">
                   <MessageCircleQuestion className="w-5 h-5 text-accent mt-0.5 flex-shrink-0" />
                   {item.q}

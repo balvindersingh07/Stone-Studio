@@ -99,16 +99,16 @@ export function ProductsPage() {
   return (
     <div>
       {/* Hero Section */}
-      <div className="bg-gradient-to-r from-primary to-primary/90 text-primary-foreground py-16">
+      <div className="bg-gradient-to-r from-primary to-primary/90 text-primary-foreground py-16 rounded-b-[2rem] soft-shadow">
         <div className="container mx-auto px-4">
-          <h1 className="text-5xl font-bold mb-4">Our Products</h1>
+          <h1 className="text-5xl font-bold mb-4 premium-title">Our Products</h1>
           <p className="text-xl text-gray-200">Discover modern natural stone collections for Indian homes</p>
         </div>
       </div>
 
       <div className="container mx-auto px-4 py-12">
         {/* Search and Filter */}
-        <div className="mb-8 flex flex-col md:flex-row gap-4">
+        <div className="mb-8 flex flex-col md:flex-row gap-4 glass-card soft-shadow rounded-2xl p-4">
           <div className="flex-1 relative">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
             <input
@@ -116,10 +116,10 @@ export function ProductsPage() {
               placeholder="Search products..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-10 pr-4 py-3 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-accent"
+              className="w-full pl-10 pr-4 py-3 border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-accent bg-white/85"
             />
           </div>
-          <button className="px-6 py-3 bg-accent text-accent-foreground hover:bg-accent-hover transition-colors rounded-lg flex items-center gap-2">
+          <button className="px-6 py-3 rounded-xl luxury-button transition-all flex items-center gap-2 justify-center">
             <Download className="w-5 h-5" />
             Download Catalog
           </button>
@@ -133,8 +133,8 @@ export function ProductsPage() {
               onClick={() => setSearchParams(category === 'all' ? {} : { category })}
               className={`px-6 py-2 rounded-full transition-colors capitalize ${
                 selectedCategory === category
-                  ? 'bg-accent text-accent-foreground'
-                  : 'bg-secondary hover:bg-muted'
+                  ? 'bg-accent text-accent-foreground soft-shadow'
+                  : 'glass-card hover:bg-muted/50'
               }`}
             >
               {categoryLabels[category]}
@@ -145,7 +145,7 @@ export function ProductsPage() {
         {/* Products Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredProducts.map((product) => (
-            <div key={product.id} className="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all group">
+            <div key={product.id} className="glass-card soft-shadow rounded-2xl overflow-hidden premium-hover transition-all group">
               <div className="relative h-64 overflow-hidden">
                 <img
                   src={product.image}
@@ -155,7 +155,7 @@ export function ProductsPage() {
                 <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-3">
                   <Link
                     to={`/products/${product.id}`}
-                    className="w-10 h-10 bg-white rounded-full flex items-center justify-center hover:bg-accent transition-colors"
+                    className="w-10 h-10 bg-white rounded-full flex items-center justify-center hover:bg-accent transition-colors soft-shadow"
                   >
                     <Eye className="w-5 h-5" />
                   </Link>
@@ -170,7 +170,7 @@ export function ProductsPage() {
                 </div>
                 <Link
                   to={`/products/${product.id}`}
-                  className="mt-4 block text-center px-4 py-2 border border-accent text-accent hover:bg-accent hover:text-accent-foreground transition-colors rounded"
+                  className="mt-4 block text-center px-4 py-2 border border-accent text-accent hover:bg-accent hover:text-accent-foreground transition-colors rounded-xl"
                 >
                   View Details
                 </Link>

@@ -29,10 +29,10 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section className="py-20 bg-secondary">
+    <section className="py-24">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold mb-4">What Our Clients Say</h2>
+          <h2 className="text-4xl font-bold mb-4 premium-title gold-line inline-block">What Our Clients Say</h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Loved by homeowners and designers across India
           </p>
@@ -42,7 +42,7 @@ export function Testimonials() {
           {testimonials.map((testimonial) => (
             <div
               key={testimonial.id}
-              className="bg-white p-8 rounded-lg shadow-sm hover:shadow-md transition-shadow relative"
+              className="glass-card soft-shadow premium-hover p-8 rounded-2xl transition-shadow relative"
             >
               <Quote className="w-10 h-10 text-accent/20 absolute top-6 right-6" />
               <div className="flex gap-1 mb-4">

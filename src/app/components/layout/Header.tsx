@@ -19,11 +19,11 @@ export function Header() {
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <header className="bg-white shadow-sm sticky top-0 z-50">
+    <header className="sticky top-0 z-50 glass-card soft-shadow border-b border-white/60">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <Link to="/" className="flex items-center gap-3">
-            <div className="w-12 h-12 bg-primary rounded flex items-center justify-center">
+            <div className="w-12 h-12 bg-primary rounded-xl flex items-center justify-center soft-shadow">
               <span className="text-accent font-bold text-2xl">SE</span>
             </div>
             <div>
@@ -37,9 +37,9 @@ export function Header() {
               <Link
                 key={item.path}
                 to={item.path}
-                className={`px-4 py-2 rounded transition-colors ${
+                className={`px-4 py-2 rounded-lg transition-all premium-hover ${
                   isActive(item.path)
-                    ? 'text-accent'
+                    ? 'text-accent bg-accent/10'
                     : 'text-foreground hover:text-accent'
                 }`}
               >
@@ -51,7 +51,7 @@ export function Header() {
           <div className="hidden lg:flex items-center gap-3">
             <Link
               to="/request-quote"
-              className="px-6 py-2.5 bg-accent text-accent-foreground rounded hover:bg-accent-hover transition-colors"
+              className="px-6 py-2.5 rounded-lg luxury-button transition-all"
             >
               Shop Now
             </Link>
@@ -59,7 +59,7 @@ export function Header() {
 
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="lg:hidden p-2"
+            className="lg:hidden p-2 rounded-lg border border-border"
           >
             {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -73,7 +73,7 @@ export function Header() {
                   key={item.path}
                   to={item.path}
                   onClick={() => setIsMenuOpen(false)}
-                  className={`px-4 py-2 rounded transition-colors ${
+                  className={`px-4 py-2 rounded-lg transition-colors ${
                     isActive(item.path)
                       ? 'bg-accent text-accent-foreground'
                       : 'hover:bg-secondary'
@@ -85,7 +85,7 @@ export function Header() {
               <Link
                 to="/request-quote"
                 onClick={() => setIsMenuOpen(false)}
-                className="mx-4 mt-2 px-6 py-2.5 bg-accent text-accent-foreground rounded hover:bg-accent-hover transition-colors text-center"
+                className="mx-4 mt-2 px-6 py-2.5 rounded-lg luxury-button transition-all text-center"
               >
                 Shop Now
               </Link>

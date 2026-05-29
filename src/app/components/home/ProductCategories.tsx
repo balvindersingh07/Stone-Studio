@@ -30,10 +30,10 @@ const categories = [
 
 export function ProductCategories() {
   return (
-    <section className="py-20 bg-secondary">
+    <section className="py-24">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold mb-4">Our Product Categories</h2>
+          <h2 className="text-4xl font-bold mb-4 premium-title gold-line inline-block">Our Product Categories</h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Explore top-selling categories for modern Indian homes and projects
           </p>
@@ -44,7 +44,7 @@ export function ProductCategories() {
             <Link
               key={category.id}
               to={`/products?category=${category.slug}`}
-              className="group bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300"
+              className="group glass-card soft-shadow rounded-2xl overflow-hidden premium-hover transition-all duration-300"
             >
               <div className="relative h-64 overflow-hidden">
                 <img

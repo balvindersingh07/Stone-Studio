@@ -40,7 +40,7 @@ export function HeroSlider() {
   const prevSlide = () => setCurrentSlide((prev) => (prev - 1 + slides.length) % slides.length);
 
   return (
-    <div className="relative h-[600px] overflow-hidden">
+    <div className="relative h-[640px] overflow-hidden rounded-b-[2rem] soft-shadow">
       {slides.map((slide, index) => (
         <div
           key={slide.id}
@@ -52,19 +52,29 @@ export function HeroSlider() {
             className="absolute inset-0 bg-cover bg-center"
             style={{ backgroundImage: `url(${slide.image})` }}
           >
-            <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/40" />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-[#1f2937]/45" />
           </div>
           <div className="relative h-full container mx-auto px-4 flex items-center">
-            <div className="max-w-2xl text-white">
-              <h1 className="text-5xl md:text-6xl font-bold mb-4">{slide.title}</h1>
+            <div className="max-w-2xl text-white glass-card rounded-3xl p-8 md:p-10 soft-shadow">
+              <h1 className="text-5xl md:text-6xl font-bold mb-4 premium-title">{slide.title}</h1>
               <p className="text-xl md:text-2xl mb-8 text-gray-200">{slide.subtitle}</p>
               <Link
                 to="/products"
-                className="inline-flex items-center gap-2 px-8 py-4 bg-accent text-accent-foreground hover:bg-accent-hover transition-colors"
+                className="inline-flex items-center gap-2 px-8 py-4 rounded-xl luxury-button transition-all"
               >
                 {slide.cta}
                 <ArrowRight className="w-5 h-5" />
               </Link>
+            </div>
+            <div className="hidden lg:flex ml-auto flex-col gap-4">
+              <div className="glass-card soft-shadow rounded-2xl p-4 floating-card">
+                <p className="text-xs text-white/80 uppercase tracking-wide">Design Quality</p>
+                <p className="text-lg font-semibold">Premium Architecture</p>
+              </div>
+              <div className="glass-card soft-shadow rounded-2xl p-4 floating-card delay-1">
+                <p className="text-xs text-white/80 uppercase tracking-wide">Material Depth</p>
+                <p className="text-lg font-semibold">3D Surface Experience</p>
+              </div>
             </div>
           </div>
         </div>
